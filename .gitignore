@@ -1,0 +1,44 @@
+# Variáveis de ambiente e credenciais
+.env
+*.env
+!.env.example
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribuição / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDEs / Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+log.out
+nohup.out
+
+# Chaves SSH (nunca commitar!)
+*.key
+*.pem
+id_rsa
+id_rsa.pub
+known_hosts

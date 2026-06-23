@@ -1,0 +1,17 @@
+[Unit]
+Description=Chatbot Tutor de Python (Streamlit)
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/chatbot_python
+EnvironmentFile=/home/ubuntu/chatbot_python/.env
+ExecStart=/home/ubuntu/chatbot_python/venv/bin/streamlit run app.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/home/ubuntu/chatbot_python/app.log
+StandardError=append:/home/ubuntu/chatbot_python/app.log
+
+[Install]
+WantedBy=multi-user.target
