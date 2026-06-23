@@ -62,10 +62,10 @@ Cada mensagem é enviada — junto com um `SYSTEM_PROMPT` que define a especiali
 ### Arquitetura da aplicação
 
 ```
-┌─────────────────┐   HTTP     ┌────────────────────────┐ chamada API ┌───────────────────────────┐
-│    Navegador    │ ─────────► │ Streamlit (Python) na  │ ──────────► │ NVIDIA API Catalog        │
-│(usuário no chat)│ ◄───────── │ VM Oracle, porta 8501  │ ◄────────── │ meta/llama-3.3-70b-instruct│
-└─────────────────┘            └────────────────────────┘             └───────────────────────────┘
+┌──────────────┐ HTTP ┌──────────────────────┐chamada API┌───────────────────────────┐
+│  Navegador   │─────►│Streamlit (Python) na │──────────►│ NVIDIA API Catalog        │
+│(usuário chat)│◄─────│VM Oracle, porta 8501 │◄──────────│meta/llama-3.3-70b-instruct│
+└──────────────┘      └──────────────────────┘           └───────────────────────────┘
 ```
 
 Fluxo de uma interação:
